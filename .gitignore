@@ -1,0 +1,21 @@
+# Build
+**/target/
+**/build/
+
+# IDE
+**/.idea/
+**/*.iml
+**/*.iws
+**/*.ipr
+**/.vscode/
+**/.settings/
+**/.classpath
+**/.project
+**/.factorypath
+
+# Maven wrapper jar (optional binary)
+**/.mvn/wrapper/maven-wrapper.jar
+
+# OS
+.DS_Store
+Thumbs.db
